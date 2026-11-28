@@ -232,12 +232,12 @@ https://wecast-bl01.flumotion.com/copesedes/malaga.mp3
 https://wecast-bl01.flumotion.com/copesedes/malaga-mas.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/copemotril/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Motril",COPE Motril
 https://wecast-bl01.flumotion.com/copesedes/motril.mp3
+#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/coperonda/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Ronda",COPE Ronda
+https://wecast-bl01.flumotion.com/copesedes/ronda.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://pbs.twimg.com/profile_images/1750090837218693120/7l1S4QEx_200x200.jpg" group-title="RADIOS AUTO" tvg-name="COPE Sevilla",COPE Sevilla
 https://wecast-bl01.flumotion.com/copesedes/sevilla.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://pbs.twimg.com/profile_images/1750090837218693120/7l1S4QEx_200x200.jpg" group-title="RADIOS AUTO" tvg-name="COPE Sevilla",COPE Sevilla
 https://wecast-bl01.flumotion.com/copesedes/sevilla-mas.mp3
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/coperonda/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Ronda",COPE Ronda
-https://wecast-bl01.flumotion.com/copesedes/ronda.mp3
 #EXTINF:-1 radio="true" tvg-id="OC_Algeciras.Radio" tvg-logo="https://graph.facebook.com/ondaceroalgeciras/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Algeciras",Onda Cero Algeciras
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_ALGECIRASAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_Almeria.Radio" tvg-logo="https://graph.facebook.com/OndaCeroAlmeria/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Almería",Onda Cero Almería
@@ -260,10 +260,10 @@ https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_JAENAAC.m3u8
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_JEREZAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_Marbella.Radio" tvg-logo="https://graph.facebook.com/onda.ceromarbella/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Marbella",Onda Cero Marbella
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MARBELLAAAC.m3u8
-#EXTINF:-1 radio="true" tvg-id="OC_Motril.Radio" tvg-logo="https://pbs.twimg.com/profile_images/805392346254868480/Jqn3SgQp_200x200.jpg" group-title="RADIOS AUTO" tvg-name="Onda Cero Motril",Onda Cero Motril
-https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MOTRILAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_Malaga.Radio" tvg-logo="https://graph.facebook.com/ondaceromalaga/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Málaga",Onda Cero Málaga
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MALAGAAAC.m3u8
+#EXTINF:-1 radio="true" tvg-id="OC_Motril.Radio" tvg-logo="https://pbs.twimg.com/profile_images/805392346254868480/Jqn3SgQp_200x200.jpg" group-title="RADIOS AUTO" tvg-name="Onda Cero Motril",Onda Cero Motril
+https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_MOTRILAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_Sevilla.Radio" tvg-logo="https://graph.facebook.com/ondacerosevilla/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Sevilla",Onda Cero Sevilla
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_SEVILLAAAC.m3u8
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/EsRadioGranada/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="esRadio Granada",esRadio Granada
@@ -300,12 +300,6 @@ https://candilradio.com/liveradio/candil/live.mp3
 https://streaming.radiorociana.com/;stream.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/web.radiosevillanas/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio Sevillanas",Radio Sevillanas
 http://radio.wesped.com:8000/;stream.mp3
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/radiochanquete/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio Chanquete",Radio Chanquete
-http://185.23.192.118:8008/;stream.mp3
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/radiochanquete/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio Chanquete",Radio Chanquete
-http://185.23.192.118:8012/;stream.mp3
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/radiochanquete/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio Chanquete",Radio Chanquete
-http://185.23.192.118:8014/;stream.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://pbs.twimg.com/profile_images/2117013357/perfil-facebook_200x200.jpg" group-title="RADIOS AUTO" tvg-name="Radio Almaina",Radio Almaina
 https://radiobot.radioslibres.info/listen/radio_almaina/radio.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/CanalMalagaRTVMunicipal/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Canal Málaga RTV",Canal Málaga RTV
@@ -371,7 +365,7 @@ https://wecast-bl01.flumotion.com/copesedes/barbastro.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/ondacerocinca/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Cinca",Onda Cero Cinca
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CINCAAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_Huesca.Radio" tvg-logo="https://graph.facebook.com/OCAragon/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Huesca",Onda Cero Huesca
-https://playerservices.streamtheworld.com/api/livestream-redirect/OC_HUESCAAAC.m3u8
+https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_HUESCAAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_Teruel.Radio" tvg-logo="https://graph.facebook.com/OCAragon/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Teruel",Onda Cero Teruel
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_TERUELAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_Zaragoza.Radio" tvg-logo="https://graph.facebook.com/OCAragon/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Zaragoza",Onda Cero Zaragoza
@@ -483,7 +477,7 @@ https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_CUENCAAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_Guadalajara.Radio" tvg-logo="https://graph.facebook.com/ondacero/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Guadalajara",Onda Cero Guadalajara
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_GUADALAJARAAAC.m3u8
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/ondacero.puertollano/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Puertollano",Onda Cero Puertollano
-https://playerservices.streamtheworld.com/api/livestream-redirect/OC_PUERTOLLANOAAC.m3u8
+https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_PUERTOLLANOAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_TalaveradelaReina.Radio" tvg-logo="https://graph.facebook.com/ondacero.talavera/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Talavera de la Reina",Onda Cero Talavera de la Reina
 https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_TALAVERAAAC.m3u8
 #EXTINF:-1 radio="true" tvg-id="OC_Toledo.Radio" tvg-logo="https://graph.facebook.com/ondacerotoledo/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Cero Toledo",Onda Cero Toledo
@@ -534,12 +528,12 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_ZAMORA
 https://wecast-bl01.flumotion.com/copesedes/avila.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/COPEBurgos/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Burgos",COPE Burgos
 https://wecast-bl01.flumotion.com/copesedes/burgos.mp3
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/EmisoraCOPESALAMANCA/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Salamanca",COPE Salamanca
-https://wecast-bl01.flumotion.com/copesedes/salamanca.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/cope.leon/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE León",COPE León
 https://wecast-bl01.flumotion.com/copesedes/leon.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/COPE/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Palencia",COPE Palencia
 https://wecast-bl01.flumotion.com/copesedes/palencia.mp3
+#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/EmisoraCOPESALAMANCA/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Salamanca",COPE Salamanca
+https://wecast-bl01.flumotion.com/copesedes/salamanca.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/copesegovia/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Segovia",COPE Segovia
 https://wecast-bl01.flumotion.com/copesedes/segovia.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/COPESoria88.9/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Soria",COPE Soria
@@ -572,6 +566,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_ASO_LEON
 https://libertaddigital-radio-live4.flumotion.com/libertaddigital/ld-live4-med.aac
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/lavozdemedina/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Onda Medina",Onda Medina
 https://s28.myradiostream.com:13006/listen.mp3
+#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/RadioGuardo/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio Guardo",Radio Guardo
+https://stream.radioguardoamgu.org/radioguardo.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/RadioUniversidadDeSalamanca/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio Universitaria Salamanca",Radio Universitaria Salamanca
 http://212.128.140.98:8000/usalradio.mp3
 #EXTINF:-1 radio="true" tvg-id="CATInformacio.Radio" tvg-logo="https://pbs.twimg.com/profile_images/1968163923477098496/blka6O_j_200x200.jpg" group-title="RADIOS AUTO" tvg-name="3CatInfo",3CatInfo
@@ -960,18 +956,18 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.m
 https://wecast-bl01.flumotion.com/copesedes/lacoruna.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/copecoruna/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Coruña",COPE Coruña
 https://wecast-bl01.flumotion.com/copesedes/lacoruna-mas.mp3
+#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/COPEferrol/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Ferrol",COPE Ferrol
+https://wecast-bl01.flumotion.com/copesedes/ferrol.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/informativoscopelugo/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Lugo",COPE Lugo
 https://wecast-bl01.flumotion.com/copesedes/lugo.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/informativoscopelugo/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Lugo",COPE Lugo
 https://wecast-bl01.flumotion.com/copesedes/lugo-mas.mp3
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/CadenaCOPEPontevedra/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Pontevedra",COPE Pontevedra
-https://wecast-bl01.flumotion.com/copesedes/pontevedra.mp3
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/COPEferrol/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Ferrol",COPE Ferrol
-https://wecast-bl01.flumotion.com/copesedes/ferrol.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/copeourense/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Orense",COPE Orense
 https://wecast-bl01.flumotion.com/copesedes/orense.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/copeourense/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Orense",COPE Orense
 https://wecast-bl01.flumotion.com/copesedes/orense-mas.mp3
+#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/CadenaCOPEPontevedra/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Pontevedra",COPE Pontevedra
+https://wecast-bl01.flumotion.com/copesedes/pontevedra.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/COPERibadeo/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Ribadeo",COPE Ribadeo
 https://wecast-bl01.flumotion.com/copesedes/ribadeo.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/copesantiago/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="COPE Santiago",COPE Santiago
@@ -1094,8 +1090,6 @@ https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_VITORIAAAC.m3u8
 https://multimedia.eitb.eus/live-content/eitbmusika-hls/master.m3u8
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/eitbEuskalKantak/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="EITB Euskal Kantak",EITB Euskal Kantak
 https://multimedia.eitb.eus/live-content/eitbeuskalkantak-hls/master.m3u8
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/vinilofm/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Vinilo FM",Vinilo FM
-https://radio.vinilofm.es/radio/8000/bizkaia.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/Tele7Radio7/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio 7",Radio 7
 https://radio7.streaming-pro.com:6146/radio7.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/BizkaiaIrratia/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Bizkaia Irratia",Bizkaia Irratia
@@ -1150,8 +1144,6 @@ https://radio-atres-live.ondacero.es/api/livestream-redirect/OC_OVIEDOAAC.m3u8
 https://radio-atres-live.ondacero.es/api/livestream-redirect/EFM_ASTURIASAAC.m3u8
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/radioqkRadioLibre/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio QK",Radio QK
 http://212.231.231.169:8000/radioqk_master.mp3
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/radiomedeafm/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Medea FM",Medea FM
-https://sonic.mediatelekom.net/8562/;.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://play-lh.googleusercontent.com/c_sl-yRJP4jzCPQjkLe0xFWuGj6Xe6JaoShibnsuV98KnDkM7Ao54DsLD_1orN2eyDbC=w200" group-title="RADIOS AUTO" tvg-name="La Mega FM Asturias",La Mega FM Asturias
 https://broadcast.radioponiente.org:8032/;.mp3
 #EXTINF:-1 radio="true" tvg-id="S_ArcoNorte.Radio" tvg-logo="https://graph.facebook.com/SerArcoNorte/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="SER Arco Norte",SER Arco Norte
@@ -1205,9 +1197,7 @@ https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/rfmoficial/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="RFM Portugal",RFM Portugal
 https://playerservices.streamtheworld.com/api/livestream-redirect/RFM.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/BFBSRadio/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="BFBS Gibraltar",BFBS Gibraltar
-https://edge-audio-02-gos1.sharp-stream.com/ssvcbfbs7.aac
-#EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/BFBSRadio/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="BFBS Gibraltar",BFBS Gibraltar
-https://edge-audio-03-gos2.sharp-stream.com/ssvcbfbs2.aac
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs7.aac
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/radiomontecarlo/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio Montecarlo Mónaco",Radio Montecarlo Mónaco
 https://icy.unitedradio.it/RMC.mp3
 #EXTINF:-1 radio="true" tvg-logo="https://graph.facebook.com/SanMarinoRTV/picture?width=200&height=200" group-title="RADIOS AUTO" tvg-name="Radio San Marino",Radio San Marino
