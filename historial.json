@@ -17,17 +17,17 @@
   "m laliga|calidad-3|opcion-2": {
     "nombre": "M+ LaLiga 1080p **",
     "calidad": 3,
-    "hash": "8b42be241cd3473aea24513c70edbc54298646b7e5bd44a03271515c38f933bf"
+    "hash": "e6e39c01d229aadfb83e0eeceefd5afbbe2b4cf595c8528250d35c963648b6a2"
   },
   "m laliga|calidad-3|opcion-3": {
     "nombre": "M+ LaLiga 1080p **",
     "calidad": 3,
-    "hash": "e6e39c01d229aadfb83e0eeceefd5afbbe2b4cf595c8528250d35c963648b6a2"
+    "hash": "63d829844491858db9ce959eaeb716c9ef31e0f99da2b69bc26952c909117822"
   },
   "m laliga|calidad-3|opcion-4": {
     "nombre": "M+ LaLiga 1080p **",
     "calidad": 3,
-    "hash": "63d829844491858db9ce959eaeb716c9ef31e0f99da2b69bc26952c909117822"
+    "hash": "8b42be241cd3473aea24513c70edbc54298646b7e5bd44a03271515c38f933bf"
   },
   "m laliga 2|calidad-2|opcion-1": {
     "nombre": "M+ LaLiga 2 720p **",
@@ -164,11 +164,6 @@
     "calidad": 3,
     "hash": "a2c545ed83a561c2463e80271a51aef5640480fe773c4336db7f11d6afc1fa2d"
   },
-  "m deportes 4|calidad-3|opcion-1": {
-    "nombre": "M+ Deportes 4 1080p **",
-    "calidad": 3,
-    "hash": "ccf2266798bd2a1a6313311094f7c13d05d7dd128965bdf6055c058aa79d204c"
-  },
   "m golf|calidad-3|opcion-1": {
     "nombre": "M+ Golf 1080p **",
     "calidad": 3,
@@ -237,12 +232,12 @@
   "dazn motogp|calidad-3|opcion-1": {
     "nombre": "Dazn MotoGP 1080p **",
     "calidad": 3,
-    "hash": "3e41b2a29faeec48c1eb66fa46b46d71b448525f876f09f26eed13a0eac37456"
+    "hash": "9309463ab83fd6c4d7f99f2ddc5b4e693898c179bf1744b6c6b98887b4a6a2bf"
   },
   "dazn motogp|calidad-3|opcion-2": {
     "nombre": "Dazn MotoGP 1080p **",
     "calidad": 3,
-    "hash": "9309463ab83fd6c4d7f99f2ddc5b4e693898c179bf1744b6c6b98887b4a6a2bf"
+    "hash": "3e41b2a29faeec48c1eb66fa46b46d71b448525f876f09f26eed13a0eac37456"
   },
   "luz|calidad-0|opcion-1": {
     "nombre": "luz *",
@@ -262,7 +257,7 @@
   "nba league pass|calidad-3|opcion-1": {
     "nombre": "NBA League Pass 1080p *",
     "calidad": 3,
-    "hash": "26a4095a37f28e689e407504a631b99918b1fc9c0c50cdd3c6b125990f638448"
+    "hash": "e7e4df4eaecdef0d344105fa385da885ca7290cd34c4957cff3d3a9fad33d72f"
   },
   "nba league pass|calidad-3|opcion-2": {
     "nombre": "NBA League Pass 1080p *",
@@ -272,6 +267,6 @@
   "nba league pass|calidad-3|opcion-3": {
     "nombre": "NBA League Pass 1080p *",
     "calidad": 3,
-    "hash": "e7e4df4eaecdef0d344105fa385da885ca7290cd34c4957cff3d3a9fad33d72f"
+    "hash": "26a4095a37f28e689e407504a631b99918b1fc9c0c50cdd3c6b125990f638448"
   }
 }
