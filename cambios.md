@@ -1,18 +1,12 @@
 # Última actualización ACE-AUTO
 
-Fecha: 02/12/2026 11:00 UTC
+Fecha: 02/12/2026 12:00 UTC
 
 Canales añadidos: 0
-Canales eliminados: 1
-Canales modificados: 7
-
-### Eliminados
-- M+ Deportes 4 1080p **
+Canales eliminados: 0
+Canales modificados: 4
 
 ### Modificados
-- M+ LaLiga 1080p **
-- M+ LaLiga 1080p **
-- M+ LaLiga 1080p **
 - Dazn MotoGP 1080p **
 - Dazn MotoGP 1080p **
 - NBA League Pass 1080p *

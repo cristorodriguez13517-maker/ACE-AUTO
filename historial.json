@@ -232,12 +232,12 @@
   "dazn motogp|calidad-3|opcion-1": {
     "nombre": "Dazn MotoGP 1080p **",
     "calidad": 3,
-    "hash": "9309463ab83fd6c4d7f99f2ddc5b4e693898c179bf1744b6c6b98887b4a6a2bf"
+    "hash": "3e41b2a29faeec48c1eb66fa46b46d71b448525f876f09f26eed13a0eac37456"
   },
   "dazn motogp|calidad-3|opcion-2": {
     "nombre": "Dazn MotoGP 1080p **",
     "calidad": 3,
-    "hash": "3e41b2a29faeec48c1eb66fa46b46d71b448525f876f09f26eed13a0eac37456"
+    "hash": "9309463ab83fd6c4d7f99f2ddc5b4e693898c179bf1744b6c6b98887b4a6a2bf"
   },
   "luz|calidad-0|opcion-1": {
     "nombre": "luz *",
@@ -262,11 +262,11 @@
   "nba league pass|calidad-3|opcion-2": {
     "nombre": "NBA League Pass 1080p *",
     "calidad": 3,
-    "hash": "9ee7b5863465422ff2ce42fefd70242ada7e93e8710d00c9b4df7b4941f674c5"
+    "hash": "26a4095a37f28e689e407504a631b99918b1fc9c0c50cdd3c6b125990f638448"
   },
   "nba league pass|calidad-3|opcion-3": {
     "nombre": "NBA League Pass 1080p *",
     "calidad": 3,
-    "hash": "26a4095a37f28e689e407504a631b99918b1fc9c0c50cdd3c6b125990f638448"
+    "hash": "9ee7b5863465422ff2ce42fefd70242ada7e93e8710d00c9b4df7b4941f674c5"
   }
 }
