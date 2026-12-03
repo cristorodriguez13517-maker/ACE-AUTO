@@ -1,18 +1,15 @@
 # Última actualización ACE-AUTO
 
-Fecha: 03/12/2026 01:00 UTC
+Fecha: 03/12/2026 02:00 UTC
 
-Canales añadidos: 2
-Canales eliminados: 1
-Canales modificados: 2
-
-### Añadidos
-- M+ Golf 2 1080p *
-- M+ Golf 2 1080p **
-
-### Eliminados
-- DAZN LaLiga 2 720p *
+Canales añadidos: 0
+Canales eliminados: 0
+Canales modificados: 6
 
 ### Modificados
+- DAZN LaLiga 1080p **
+- DAZN LaLiga 1080p **
+- DAZN LaLiga 1080p **
 - M+ Liga de Campeones 1080p **
 - M+ Liga de Campeones 1080p **
+- luz *
