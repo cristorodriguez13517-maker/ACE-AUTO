@@ -1,71 +1,17 @@
 # Última actualización ACE-AUTO
 
-Fecha: 03/12/2026 06:00 UTC
+Fecha: 03/12/2026 07:00 UTC
 
-Canales añadidos: 43
-Canales eliminados: 14
-Canales modificados: 10
+Canales añadidos: 1
+Canales eliminados: 2
+Canales modificados: 14
 
 ### Añadidos
 - M+ LaLiga 720p **
-- M+ LaLiga 1080p **
-- M+ LaLiga 2 720p **
-- M+ LaLiga 3 720p *
-- M+ LaLiga 3 720p **
-- M+ LaLiga 3 1080p **
-- M+ LaLiga 4 1080p **
-- M+ Liga de Campeones 2 720p *
-- M+ Liga de Campeones 2 1080p **
-- DAZN Baloncesto 720p *
-- DAZN Baloncesto 1080p *
-- DAZN Baloncesto 1080p **
-- DAZN Baloncesto 2 720p *
-- DAZN Baloncesto 3 720p *
-- M+ Baloncesto 4 1080p **
-- DAZN 1 1080p *
-- DAZN 2 720p **
-- DAZN 2 1080p *
-- DAZN 2 1080p **
-- DAZN F1 720p **
-- DAZN F1 720p **
-- DAZN F1 1080p *
-- DAZN F1 1080p *
-- DAZN F1 1080p **
-- DAZN F1 1080p **
-- DAZN F1 1080p **
-- MOVISTAR PLUS 1080p *
-- MOVISTAR PLUS 1080p **
-- M+ Deportes 720p **
-- M+ Deportes 2 720p *
-- M+ Deportes 2 1080p **
-- M+ Golf 1080p *
-- M+ Golf 1080p **
-- M+ Vamos 720p **
-- M+ Vamos 1080p **
-- M+ VAMOS 2 1080p **
-- M+ VAMOS 3 720p **
-- Esport3 720p *
-- Esport3 1080p **
-- NBA ESPN 720p *
-- NBA ESPN 1080p *
-- NBA League Pass 1080p *
-- NBA League Pass 1080p *
 
 ### Eliminados
-- DAZN LaLiga 720p *
-- DAZN LaLiga 1080p **
-- DAZN LaLiga 1080p **
-- DAZN LaLiga 1080p **
-- DAZN LaLiga 2 1080p *
-- Eurosport 1 1080p *
-- Eurosport 1 1080p **
-- Eurosport 2 720p **
-- M+ Deportes 1080p **
-- M+ VAMOS 3 1080p **
-- A Punt 1080p *
-- A Punt 1080p **
-- luz *
-- luz **
+- DAZN Baloncesto 1080p **
+- DAZN 2 1080p **
 
 ### Modificados
 - M+ LaLiga 720p *
@@ -73,8 +19,12 @@ Canales modificados: 10
 - M+ LaLiga 1080p **
 - M+ Liga de Campeones 1080p **
 - M+ Liga de Campeones 1080p **
-- M+ Vamos 1080p *
-- M+ VAMOS 2 1080p **
-- M+ VAMOS 3 1080p *
-- Esport3 1080p *
+- DAZN Baloncesto 1080p **
+- DAZN F1 720p **
+- DAZN F1 720p **
+- DAZN F1 1080p *
+- DAZN F1 1080p *
+- DAZN F1 1080p **
+- DAZN F1 1080p **
+- NBA League Pass 1080p *
 - NBA League Pass 1080p *
