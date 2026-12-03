@@ -70,11 +70,11 @@ http://127.0.0.1:6878/ace/getstream?id=bde7a5179b0d5dcbcdcadeddddcbcd128aca7c61
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 720p **
 http://127.0.0.1:6878/ace/getstream?id=f2a960329b320cdbbad62293cc24497fba34ea9b
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
-http://127.0.0.1:6878/ace/getstream?id=55ccb5be2bd7e5044c689d4defd05dc517a3b6da
-#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
 http://127.0.0.1:6878/ace/getstream?id=295605d40eee5ba2b9edbae2c69db08e531701e2
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
 http://127.0.0.1:6878/ace/getstream?id=103960d205a386d093beb4b220ca94d0050aea1e
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
+http://127.0.0.1:6878/ace/getstream?id=55ccb5be2bd7e5044c689d4defd05dc517a3b6da
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKBCa6SydXxbOh3qbRLTAWW6FOnRo5nXa9kw&s" group-title="CANO AUTO",SKY Sports LaLiga 1080p **
 http://127.0.0.1:6878/ace/getstream?id=6feb1c417a2b6c538245bb28f9985c4e49214c37
 #EXTINF:-1 tvg-id="Movistar Plus+ HD" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="CANO AUTO",MOVISTAR PLUS 1080p *
