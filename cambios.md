@@ -1,15 +1,15 @@
 # Última actualización ACE-AUTO
 
-Fecha: 04/12/2026 06:00 UTC
+Fecha: 04/12/2026 07:00 UTC
 
 Canales añadidos: 0
-Canales eliminados: 0
-Canales modificados: 11
+Canales eliminados: 1
+Canales modificados: 8
+
+### Eliminados
+- SKY Sports LaLiga 1080p **
 
 ### Modificados
-- M+ LaLiga 1080p **
-- M+ LaLiga 1080p **
-- DAZN LaLiga 1080p **
 - DAZN LaLiga 1080p **
 - DAZN LaLiga 1080p **
 - M+ Liga de Campeones 4 1080p **
