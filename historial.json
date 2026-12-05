@@ -12,12 +12,12 @@
   "m laliga|calidad-3|opcion-1": {
     "nombre": "M+ LaLiga 1080p **",
     "calidad": 3,
-    "hash": "61791bd4e84c3e68b7bd5c41509638900bb152cbf882fc252c8892edb962b145"
+    "hash": "3afc6a3932d32140d38e81a3176b3cf6ca4d715c6a67fd892b79b22974adc67b"
   },
   "m laliga|calidad-3|opcion-2": {
     "nombre": "M+ LaLiga 1080p **",
     "calidad": 3,
-    "hash": "3afc6a3932d32140d38e81a3176b3cf6ca4d715c6a67fd892b79b22974adc67b"
+    "hash": "61791bd4e84c3e68b7bd5c41509638900bb152cbf882fc252c8892edb962b145"
   },
   "m laliga|calidad-3|opcion-3": {
     "nombre": "M+ LaLiga 1080p **",
@@ -28,6 +28,11 @@
     "nombre": "M+ LaLiga 2 720p **",
     "calidad": 2,
     "hash": "8529ba5118e6716bedd49c13313aace3d7edb6481693f0fcbd77f912a5390fb8"
+  },
+  "m laliga 2|calidad-3|opcion-1": {
+    "nombre": "M+ LaLiga 2 1080p **",
+    "calidad": 3,
+    "hash": "c6135b8b2a6a7ffff943dc418150030337d8ef20c42d08426a168bdda74748ff"
   },
   "m laliga 3|calidad-2|opcion-1": {
     "nombre": "M+ LaLiga 3 720p **",
@@ -43,6 +48,11 @@
     "nombre": "M+ LaLiga 4 720p **",
     "calidad": 2,
     "hash": "757b0ab9e7fee1201c8b4ef0d036006a4d74684321017ce20d4b1706c099e047"
+  },
+  "m laliga 4|calidad-3|opcion-1": {
+    "nombre": "M+ LaLiga 4 1080p *",
+    "calidad": 3,
+    "hash": "c81aeac0bb3252bb4e3a533a4fcd3ec1662ae26525cfbc503b08da585368e35b"
   },
   "dazn laliga|calidad-2|opcion-1": {
     "nombre": "DAZN LaLiga 720p *",
@@ -74,11 +84,6 @@
     "calidad": 3,
     "hash": "5b9351985e956d1ad21058254d11da55b126b72f696d1a3ed1274ebe938c00a7"
   },
-  "dazn laliga 2|calidad-2|opcion-1": {
-    "nombre": "DAZN LaLiga 2 720p **",
-    "calidad": 2,
-    "hash": "d1d524996b6b1ee35d970fbbc56c50032d23d3fdc80eeb0f49cc6d80e6df466d"
-  },
   "dazn laliga 2|calidad-3|opcion-1": {
     "nombre": "DAZN LaLiga 2 1080p *",
     "calidad": 3,
@@ -89,11 +94,6 @@
     "calidad": 3,
     "hash": "3660ee2f11390e2c1a37a1ebbc7b9be1156e0122fa28e58057e493807efdabeb"
   },
-  "m liga de campeones|calidad-2|opcion-1": {
-    "nombre": "M+ Liga de Campeones 720p *",
-    "calidad": 2,
-    "hash": "3524b1c539d5b5b4d0702b647ab68a30eeb6dd562434cd5b42f1b0daecab2431"
-  },
   "m liga de campeones|calidad-3|opcion-1": {
     "nombre": "M+ Liga de Campeones 1080p *",
     "calidad": 3,
@@ -102,12 +102,12 @@
   "m liga de campeones|calidad-3|opcion-2": {
     "nombre": "M+ Liga de Campeones 1080p **",
     "calidad": 3,
-    "hash": "59edb6b2d735e94cf3bf8efbf5ec275e7f24145acbf388adc9fcda8ed847203b"
+    "hash": "e19e796641c36ae505b80e7ce42856b9bec51d6e57bbc6b7d8f6e0e7c1945486"
   },
   "m liga de campeones|calidad-3|opcion-3": {
     "nombre": "M+ Liga de Campeones 1080p **",
     "calidad": 3,
-    "hash": "e19e796641c36ae505b80e7ce42856b9bec51d6e57bbc6b7d8f6e0e7c1945486"
+    "hash": "59edb6b2d735e94cf3bf8efbf5ec275e7f24145acbf388adc9fcda8ed847203b"
   },
   "m liga de campeones 2|calidad-2|opcion-1": {
     "nombre": "M+ Liga de Campeones 2 720p *",
@@ -120,6 +120,11 @@
     "hash": "022d0dd7d70055a630545ab8f86e223d3f9dfabc259d31b7b43805de0c275af0"
   },
   "m liga de campeones 3|calidad-2|opcion-1": {
+    "nombre": "M+ Liga de Campeones 3 720p *",
+    "calidad": 2,
+    "hash": "fe083c1df02575122b58fa1213dc3dee6a767c81dea2e08b3b398f2d44ea703c"
+  },
+  "m liga de campeones 3|calidad-2|opcion-2": {
     "nombre": "M+ Liga de Campeones 3 720p **",
     "calidad": 2,
     "hash": "8a02fde91d42a8e5f5998d91a97f2da3ddb644ce8bb35ce03f8489de1ddd766b"
@@ -144,20 +149,25 @@
     "calidad": 3,
     "hash": "ad6a1d846eb83342679ca73233b332d1483c2ab145b541d693a19cc300bf662e"
   },
+  "m liga de campeones 6|calidad-3|opcion-1": {
+    "nombre": "M+ Liga de Campeones 6 1080p **",
+    "calidad": 3,
+    "hash": "bb69a2eae0431d0761728b8ae2845ba0446a3805a33e34b0bdd7219b4bddb110"
+  },
   "m liga de campeones 8|calidad-3|opcion-1": {
     "nombre": "M+ Liga de Campeones 8 1080p **",
     "calidad": 3,
     "hash": "545cf1024127beb6ae2c9b922393146fbfd6fb4b97595e4480c7b2d2fd40755a"
   },
+  "m liga de campeones 9|calidad-3|opcion-1": {
+    "nombre": "M+ Liga de Campeones 9 1080p **",
+    "calidad": 3,
+    "hash": "f308f5e537cc024346a66ee2b3c25bc832ec6bc1ff83522111a1f9206f9d0494"
+  },
   "dazn baloncesto|calidad-2|opcion-1": {
     "nombre": "DAZN Baloncesto 720p *",
     "calidad": 2,
     "hash": "8e712aa2f6acba5a42d961cef2cb8a16976290ebdcd58694a3d3cbbb1d6ebd9f"
-  },
-  "dazn baloncesto|calidad-2|opcion-2": {
-    "nombre": "DAZN Baloncesto 720p **",
-    "calidad": 2,
-    "hash": "a5378beeb3189c17ebac7b67426cda33bc0561bf8f05674f817fbde2310d66f5"
   },
   "dazn baloncesto|calidad-3|opcion-1": {
     "nombre": "DAZN Baloncesto 1080p *",
@@ -167,12 +177,12 @@
   "dazn baloncesto|calidad-3|opcion-2": {
     "nombre": "DAZN Baloncesto 1080p **",
     "calidad": 3,
-    "hash": "10597f75ee48c6fb9f753f2b2a9b76285df8f0ddbf25353ffbab12ecef0f6918"
+    "hash": "cba246dad6421fe45855df10145a5732c31bfa7463871fb899e2229ac247a003"
   },
   "dazn baloncesto|calidad-3|opcion-3": {
     "nombre": "DAZN Baloncesto 1080p **",
     "calidad": 3,
-    "hash": "cba246dad6421fe45855df10145a5732c31bfa7463871fb899e2229ac247a003"
+    "hash": "10597f75ee48c6fb9f753f2b2a9b76285df8f0ddbf25353ffbab12ecef0f6918"
   },
   "dazn baloncesto 2|calidad-3|opcion-1": {
     "nombre": "DAZN Baloncesto 2 1080p **",
@@ -205,11 +215,6 @@
     "hash": "558c3f7b78f1d657a2ed1862d53a03f15a4dad911f6256dd71d590f3a6a4c2e6"
   },
   "m baloncesto 3|calidad-3|opcion-1": {
-    "nombre": "M+ Baloncesto 3 1080p *",
-    "calidad": 3,
-    "hash": "5ee3d9fc2c59a1f9825f0ef912a79bd78dee73caf787180eaf048c63a8b93e3b"
-  },
-  "m baloncesto 3|calidad-3|opcion-2": {
     "nombre": "M+ Baloncesto 3 1080p **",
     "calidad": 3,
     "hash": "77328f25d0dd65f820c99701fadd06b55b903c8c7f3f04a036a800e9a2beda74"
@@ -244,11 +249,6 @@
     "calidad": 3,
     "hash": "76c34e526ad96ef2bc39184b6c16f00ad31a0a972ce4c8df38565975194d9123"
   },
-  "dazn 3|calidad-3|opcion-2": {
-    "nombre": "DAZN 3 1080p **",
-    "calidad": 3,
-    "hash": "e461200f491d7236607e84234955e50013f7c009d3b84a0547da9e3d0fc864f8"
-  },
   "eurosport 1|calidad-3|opcion-1": {
     "nombre": "Eurosport 1 1080p *",
     "calidad": 3,
@@ -280,29 +280,24 @@
     "hash": "e19a92235c5fd8362ebbd1af2248d22cad460c01eb0bb76093506490fd2ced2e"
   },
   "dazn f1|calidad-3|opcion-2": {
-    "nombre": "DAZN F1 1080p **",
+    "nombre": "DAZN F1 1080p *",
     "calidad": 3,
-    "hash": "f194a58cb21b333bc594282a8005a327f672e7de431a8b486b2769a5b274e13c"
+    "hash": "9d7e3db4c1202477eed87ac65e1cf134fb8c2307f108988f3b3370ea6af0ff8e"
   },
   "dazn f1|calidad-3|opcion-3": {
     "nombre": "DAZN F1 1080p **",
     "calidad": 3,
-    "hash": "644cdaafe9efd35a8e0f7404deffeb5fddffff61b4dbdb7223d77c9a1927230f"
+    "hash": "67293b5d45de3739cd72dff3f7965fda260855f0611fff3604fb5e579747a6e1"
   },
   "dazn f1|calidad-3|opcion-4": {
     "nombre": "DAZN F1 1080p **",
     "calidad": 3,
-    "hash": "67293b5d45de3739cd72dff3f7965fda260855f0611fff3604fb5e579747a6e1"
+    "hash": "644cdaafe9efd35a8e0f7404deffeb5fddffff61b4dbdb7223d77c9a1927230f"
   },
   "laliga tv hypermotion|calidad-2|opcion-1": {
     "nombre": "LaLiga TV Hypermotion 720p *",
     "calidad": 2,
     "hash": "7f84fe22ecac89087f241dd83968e62f5063870a3457b25979cdad482b5a9048"
-  },
-  "laliga tv hypermotion|calidad-2|opcion-2": {
-    "nombre": "LaLiga TV Hypermotion 720p **",
-    "calidad": 2,
-    "hash": "f04a13930623c84469303fd293433400a2793768cfeb0664d55148868cd1b27c"
   },
   "laliga tv hypermotion|calidad-3|opcion-1": {
     "nombre": "LaLiga TV Hypermotion 1080p *",
@@ -329,6 +324,11 @@
     "calidad": 3,
     "hash": "637fb02fa0920a9ed8f71665c0886e31ed0289b75e679cd3284a705c73082bce"
   },
+  "sky sports laliga|calidad-3|opcion-1": {
+    "nombre": "SKY Sports LaLiga 1080p *",
+    "calidad": 3,
+    "hash": "b6397bd3ae9679f6d0d51340043913683c796730ab2005a7a4bc2a464b5fa8eb"
+  },
   "movistar plus|calidad-3|opcion-1": {
     "nombre": "MOVISTAR PLUS 1080p **",
     "calidad": 3,
@@ -354,22 +354,47 @@
     "calidad": 2,
     "hash": "23b696a995edd44df1e0fb4facc10629dcff5a713801931efe79809e8b144de8"
   },
+  "m deportes 2|calidad-3|opcion-1": {
+    "nombre": "M+ Deportes 2 1080p **",
+    "calidad": 3,
+    "hash": "feba9b1999b75be3620122d7a9fe84cdb3a4f128cbe1c2cb45f7c5a6021db0d5"
+  },
   "m deportes 3|calidad-2|opcion-1": {
     "nombre": "M+ Deportes 3 720p **",
     "calidad": 2,
     "hash": "08fbe9d0a96d3d1be4fafa17b8dfa06a2ad4258df585b6e637854dbb00ec3897"
-  },
-  "m deportes 3|calidad-3|opcion-1": {
-    "nombre": "M+ Deportes 3 1080p **",
-    "calidad": 3,
-    "hash": "852ead7fff4b8accbc2a6b251cd19779644f82ebf0335f1b56f978c13d988d2e"
   },
   "m deportes 4|calidad-2|opcion-1": {
     "nombre": "M+ Deportes 4 720p *",
     "calidad": 2,
     "hash": "991cb2694292a2cdf532eeb1c9acc3e2c11f9063aa9a8331300a45a3a303e292"
   },
+  "m deportes 5|calidad-3|opcion-1": {
+    "nombre": "M+ Deportes 5 1080p **",
+    "calidad": 3,
+    "hash": "fe4fc5ee492e5ad388beec3640d04ba81cb224b51bf36ae8068009cff4acf69a"
+  },
+  "m deportes 7|calidad-3|opcion-1": {
+    "nombre": "M+ Deportes 7 1080p *",
+    "calidad": 3,
+    "hash": "1a995480ac724b1c3d89d78a603a92168df713d1bdb71506bf88499aa7a0381c"
+  },
+  "m deportes 8|calidad-3|opcion-1": {
+    "nombre": "M+ Deportes 8 1080p **",
+    "calidad": 3,
+    "hash": "dc0941012b82ecb0d824f1f199acf03ca22bdf180642855409ab2e87e9dfd402"
+  },
+  "m golf|calidad-2|opcion-1": {
+    "nombre": "M+ Golf 720p *",
+    "calidad": 2,
+    "hash": "1bccbece58cad5add8096c4a5360963475b558191536675f20085ece298d8d51"
+  },
   "m golf 2|calidad-3|opcion-1": {
+    "nombre": "M+ Golf 2 1080p *",
+    "calidad": 3,
+    "hash": "1527f4b59e7cad16179cfd470764170d6f4760134db3c811fb4179242f9e0003"
+  },
+  "m golf 2|calidad-3|opcion-2": {
     "nombre": "M+ Golf 2 1080p **",
     "calidad": 3,
     "hash": "743db70eb7cf00b7ae06a8fe9beaadce8e5e8fb7b102c6b21e51042b6d05e7b6"
@@ -384,17 +409,27 @@
     "calidad": 2,
     "hash": "6274de72d2b9e18868ed73c9961f09c1a9d019e7baa8e9754e5930b4f08fb8f4"
   },
+  "m vamos 2|calidad-3|opcion-1": {
+    "nombre": "M+ VAMOS 2 1080p *",
+    "calidad": 3,
+    "hash": "8fbeb7f507504e6410bda53d37a6ffcec0534231e7f26f3c7cc83bc7826bf099"
+  },
+  "m vamos 2|calidad-3|opcion-2": {
+    "nombre": "M+ VAMOS 2 1080p **",
+    "calidad": 3,
+    "hash": "1f32c1fb86792b0a561c9da7e2af4b79bd798dccf232c46342d0f303c50bd232"
+  },
+  "m vamos 3|calidad-3|opcion-1": {
+    "nombre": "M+ VAMOS 3 1080p *",
+    "calidad": 3,
+    "hash": "261852b9166e06639a6e1510438d70c9e0145d0a6c817f6c53224bf433c86796"
+  },
   "rfef tv|calidad-3|opcion-1": {
     "nombre": "RFEF TV 1080p *",
     "calidad": 3,
     "hash": "fd621d81dd95f107df26b16f00aee57d44f70c3de8c71411cd50eb4a0df354ce"
   },
   "rfef tv|calidad-3|opcion-2": {
-    "nombre": "RFEF TV 1080p **",
-    "calidad": 3,
-    "hash": "b4c97e4c997df508e7428fc7d404c12ca4b3694072d45e8d429aef7b14846ca6"
-  },
-  "rfef tv|calidad-3|opcion-3": {
     "nombre": "RFEF TV 1080p **",
     "calidad": 3,
     "hash": "cf8f0a664106d331e7f39bb2e1addbb57059fe8a09704fa25fc0f26c52a796d0"
@@ -405,6 +440,11 @@
     "hash": "2685d5b3862fc7f10ef30544eca38348e84053dc4c28cfb82697c96d936c4bb3"
   },
   "la 1 tve|calidad-3|opcion-1": {
+    "nombre": "La 1 TVE 1080p **",
+    "calidad": 3,
+    "hash": "edf05a0cff65a88ba039e8fdb467e6374e716f70486bade6b49787ebba53fe23"
+  },
+  "la 1 tve|calidad-3|opcion-2": {
     "nombre": "La 1 TVE 1080p **",
     "calidad": 3,
     "hash": "a68acd607a3caecdfe1e321a74dffe914fc04cfaf92c877e7bcc809cb5544a6d"
@@ -459,11 +499,6 @@
     "calidad": 3,
     "hash": "784f0b04c90a3497a890a463a75416457e23edf5afe9bb97feddce4161a9558d"
   },
-  "rally tv|calidad-0|opcion-1": {
-    "nombre": "RALLY TV **",
-    "calidad": 0,
-    "hash": "ca87258b8124e057a619a817b489af0f5bf3ecdb947352463520139a21a40caa"
-  },
   "real madrid tv|calidad-3|opcion-1": {
     "nombre": "Real Madrid TV 1080p *",
     "calidad": 3,
@@ -473,6 +508,11 @@
     "nombre": "Real Madrid TV 1080p **",
     "calidad": 3,
     "hash": "d229d0abd71bf5847c85e184b8dd5075eff74f4a6b8e7963b46d082df44a1235"
+  },
+  "sport tv3|calidad-2|opcion-1": {
+    "nombre": "SPORT TV3 720p **",
+    "calidad": 2,
+    "hash": "fad01bac194437aef92a351cb513b25fb0a1055caa6b5d775ebe36393c72da53"
   },
   "sport tv3|calidad-3|opcion-1": {
     "nombre": "SPORT TV3 1080p **",
@@ -507,12 +547,12 @@
   "luz|calidad-0|opcion-1": {
     "nombre": "luz *",
     "calidad": 0,
-    "hash": "fa46f96ec0f5143e45ad1eae3ef14b0b13fca201a3eaf088c0bfe069a73153e8"
+    "hash": "2b90a0630468440cdb3a4e5934650bd6e9621abd22fe84e3ae70c5765b9e7d48"
   },
   "luz|calidad-0|opcion-2": {
     "nombre": "luz **",
     "calidad": 0,
-    "hash": "0dcfa69d4743cd52deff4feb90dbbf80b38c6cb63cc6f1e024de3d4cd64759b5"
+    "hash": "43faad121060b5085e99e4c6f0689c202449f1664604b97bb02955ab08782a46"
   },
   "sky sport motogp|calidad-3|opcion-1": {
     "nombre": "Sky Sport MotoGP 1080p **",
@@ -523,6 +563,11 @@
     "nombre": "NBA League Pass 1080p *",
     "calidad": 3,
     "hash": "26a4095a37f28e689e407504a631b99918b1fc9c0c50cdd3c6b125990f638448"
+  },
+  "nba league pass|calidad-3|opcion-2": {
+    "nombre": "NBA League Pass 1080p *",
+    "calidad": 3,
+    "hash": "9ee7b5863465422ff2ce42fefd70242ada7e93e8710d00c9b4df7b4941f674c5"
   },
   "sky sport tennis|calidad-3|opcion-1": {
     "nombre": "Sky Sport Tennis 1080p **",
@@ -547,7 +592,7 @@
   "ufc|calidad-0|opcion-1": {
     "nombre": "UFC *",
     "calidad": 0,
-    "hash": "6ae3f757d5e69eb59c6fd4bb3191f11048fd9cb97141e1e18ff6a218213affc3"
+    "hash": "cb34ff7fd4cb8557e8309261d3bdad5f34f963b3a807ce2cc95e548139a8622c"
   },
   "ufc|calidad-0|opcion-2": {
     "nombre": "UFC *",
@@ -562,7 +607,7 @@
   "ufc|calidad-0|opcion-4": {
     "nombre": "UFC *",
     "calidad": 0,
-    "hash": "cb34ff7fd4cb8557e8309261d3bdad5f34f963b3a807ce2cc95e548139a8622c"
+    "hash": "6ae3f757d5e69eb59c6fd4bb3191f11048fd9cb97141e1e18ff6a218213affc3"
   },
   "ufc|calidad-0|opcion-5": {
     "nombre": "UFC **",
