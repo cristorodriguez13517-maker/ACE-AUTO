@@ -1,33 +1,55 @@
 # Última actualización ACE-AUTO
 
-Fecha: 05/12/2026 13:00 UTC
+Fecha: 05/12/2026 14:00 UTC
 
-Canales añadidos: 0
-Canales eliminados: 1
-Canales modificados: 21
+Canales añadidos: 12
+Canales eliminados: 12
+Canales modificados: 18
+
+### Añadidos
+- M+ LaLiga 2 720p **
+- DAZN LaLiga 720p **
+- DAZN LaLiga 2 720p **
+- DAZN LaLiga 4 1080p **
+- M+ Baloncesto 2 1080p **
+- LaLiga TV Hypermotion 720p **
+- LaLiga TV Hypermotion 1080p *
+- LaLiga TV Hypermotion 1080p **
+- LaLiga TV Hypermotion 2 720p *
+- M+ Golf 720p *
+- M+ Golf 1080p *
+- M+ Golf 1080p **
 
 ### Eliminados
-- DAZN 4 **
+- M+ Deportes 4 1080p *
+- M+ Deportes 6 1080p *
+- M+ Deportes 6 1080p **
+- M+ Deportes 7 1080p **
+- M+ Vamos 720p *
+- M+ VAMOS 3 720p **
+- M+ VAMOS 3 1080p **
+- Bein Sports 2 TR 1080p *
+- SPORT TV3 1080p **
+- Sport TV4 1080p *
+- NBA League Pass 1080p *
+- NBA League Pass 1080p *
 
 ### Modificados
-- M+ LaLiga 1080p **
-- M+ LaLiga 1080p **
-- DAZN LaLiga 1080p **
+- DAZN LaLiga 720p *
 - DAZN LaLiga 1080p **
 - DAZN LaLiga 1080p **
 - M+ Liga de Campeones 4 1080p **
 - M+ Liga de Campeones 4 1080p **
-- DAZN Baloncesto 1080p **
-- DAZN Baloncesto 1080p **
+- M+ Baloncesto 2 1080p *
 - DAZN F1 720p **
 - DAZN F1 720p **
 - DAZN F1 1080p **
 - DAZN F1 1080p **
-- RFEF TV 1080p *
-- RFEF TV 1080p *
+- M+ Deportes 7 1080p **
+- M+ VAMOS 3 1080p **
+- SPORT TV3 1080p **
+- luz *
+- luz **
 - NBA League Pass 1080p *
-- NBA League Pass 1080p *
-- NBA League Pass 1080p *
-- UFC *
 - UFC *
 - UFC *
