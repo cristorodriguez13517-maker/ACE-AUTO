@@ -2,19 +2,17 @@
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 720p **
 http://127.0.0.1:6878/ace/getstream?id=e2e77a9286f288041a9e981b6524b655723897ec
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
-http://127.0.0.1:6878/ace/getstream?id=faff1685aede16cf4347e3071f5b9d2d78e2b983
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
 http://127.0.0.1:6878/ace/getstream?id=cb2d111a304bb5a1b9770e9f331148155045717d
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
 http://127.0.0.1:6878/ace/getstream?id=64c8942cc3a7d51ca21ae219887336cd3c43f083
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
+http://127.0.0.1:6878/ace/getstream?id=faff1685aede16cf4347e3071f5b9d2d78e2b983
 #EXTINF:-1 tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.ibb.co/BZF0xG9/liga3.png" group-title="CANO AUTO",M+ LaLiga 3 720p **
 http://127.0.0.1:6878/ace/getstream?id=233e6e8d2b70bcab7796dccbdcb03aca27bcebd2
 #EXTINF:-1 tvg-id="M+ LaLiga 3 HD" tvg-logo="https://i.ibb.co/BZF0xG9/liga3.png" group-title="CANO AUTO",M+ LaLiga 3 1080p **
 http://127.0.0.1:6878/ace/getstream?id=80b709f5e05048a157b7aa2f8a5e24ce2f93ce55
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="CANO AUTO",M+ LaLiga 4 720p **
 http://127.0.0.1:6878/ace/getstream?id=666bbd6900481911a6d85233d46f6a895139fa32
-#EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png" group-title="CANO AUTO",M+ LaLiga 4 1080p *
-http://127.0.0.1:6878/ace/getstream?id=7fb2b63c9fe47472f88a7f510a21944f4bdf3ee1
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="CANO AUTO",DAZN LaLiga 720p *
 http://127.0.0.1:6878/ace/getstream?id=474c09e3e2f551d97b6da4f08ba903799cf7e8e2
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="CANO AUTO",DAZN LaLiga 720p **
@@ -76,9 +74,9 @@ http://127.0.0.1:6878/ace/getstream?id=f2a960329b320cdbbad62293cc24497fba34ea9b
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p *
 http://127.0.0.1:6878/ace/getstream?id=ce8aeff26f552143c31e4ef64f82b5a2fd56b661
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
-http://127.0.0.1:6878/ace/getstream?id=55ccb5be2bd7e5044c689d4defd05dc517a3b6da
-#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
 http://127.0.0.1:6878/ace/getstream?id=103960d205a386d093beb4b220ca94d0050aea1e
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
+http://127.0.0.1:6878/ace/getstream?id=55ccb5be2bd7e5044c689d4defd05dc517a3b6da
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="CANO AUTO",LaLiga TV Hypermotion 1080p *
 http://127.0.0.1:6878/ace/getstream?id=0623294ea7e2b2eb1272ae8d83d3673afde9d3ca
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="CANO AUTO",LaLiga TV Hypermotion 1080p **
@@ -108,9 +106,9 @@ http://127.0.0.1:6878/ace/getstream?id=10485266e6d037d536f38c0428b3008b13cc8697
 #EXTINF:-1 tvg-logo="https://cloudfront-eu-central-1.images.arcpublishing.com/prisaradio/MI4TPPGPBRNYPLZDFOSYU26CG4.jpg" group-title="CANO AUTO",CUATRO 1080p **
 http://127.0.0.1:6878/ace/getstream?id=d631dd998e0c989a944ee8752753a92b51387d22
 #EXTINF:-1 tvg-id="La 1 HD" tvg-logo="https://i.ibb.co/Vf2GT70/la1.png" group-title="CANO AUTO",La 1 TVE 1080p **
-http://127.0.0.1:6878/ace/getstream?id=c716ee2a4842eb465d99cced065d2a8aa26086b1
-#EXTINF:-1 tvg-id="La 1 HD" tvg-logo="https://i.ibb.co/Vf2GT70/la1.png" group-title="CANO AUTO",La 1 TVE 1080p **
 http://127.0.0.1:6878/ace/getstream?id=adebd85cebd73663c80f7f081c00c756e686ee87
+#EXTINF:-1 tvg-id="La 1 HD" tvg-logo="https://i.ibb.co/Vf2GT70/la1.png" group-title="CANO AUTO",La 1 TVE 1080p **
+http://127.0.0.1:6878/ace/getstream?id=c716ee2a4842eb465d99cced065d2a8aa26086b1
 #EXTINF:-1 tvg-id="La 2" tvg-logo="https://img2.rtve.es/n/2220921" group-title="CANO AUTO",La 2 TVE 1080p **
 http://127.0.0.1:6878/ace/getstream?id=445b590ac4beb69c4e3c7bc81521f561c21c5498
 #EXTINF:-1 group-title="CANO AUTO",M+ 0 1080p **
