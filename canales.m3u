@@ -4,9 +4,9 @@ http://127.0.0.1:6878/ace/getstream?id=086eda0912d34fbe8f15062230ab6af04a3f72c7
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 720p **
 http://127.0.0.1:6878/ace/getstream?id=39016e498bcd8cf6d5f23572e91e6c069b3393d8
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
-http://127.0.0.1:6878/ace/getstream?id=4e82faeab71cc424d211394281d86899cbaa19ee
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
 http://127.0.0.1:6878/ace/getstream?id=c041c5dd05618566ef47dd30338775cc651cc3db
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
+http://127.0.0.1:6878/ace/getstream?id=4e82faeab71cc424d211394281d86899cbaa19ee
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
 http://127.0.0.1:6878/ace/getstream?id=90e5a8dbd129a9a50e6cb83ac8484677985fbff4
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="CANO AUTO",M+ LaLiga 2 720p **
@@ -73,10 +73,6 @@ http://127.0.0.1:6878/ace/getstream?id=fe55c01338904299276439f70e9faa761eca33a7
 http://127.0.0.1:6878/ace/getstream?id=fd2ecf15be3feaa307c51134aee067fcf52e895d
 #EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="CANO AUTO",M+ Golf 720p *
 http://127.0.0.1:6878/ace/getstream?id=562b99e0b5d6877682a539423fb4e4bae48eeb47
-#EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="CANO AUTO",M+ Golf 1080p *
-http://127.0.0.1:6878/ace/getstream?id=5f4f2c959c267b6ff25ffd3856d0fc685ed5f80d
-#EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="CANO AUTO",M+ Golf 1080p **
-http://127.0.0.1:6878/ace/getstream?id=5ce2669399fc9a7e527fffb2c8179c03a9de82a3
 #EXTINF:-1 tvg-id="M+ Golf HD" tvg-logo="https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png" group-title="CANO AUTO",M+ Golf 1080p **
 http://127.0.0.1:6878/ace/getstream?id=0a4c66b985bb363736f0a72d65caf18af5fa8a0f
 #EXTINF:-1 tvg-id="M+ Golf 2 HD" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/irjqp71744196637.png" group-title="CANO AUTO",M+ Golf 2 1080p *
@@ -89,14 +85,14 @@ http://127.0.0.1:6878/ace/getstream?id=47d56510611cc08a1210ce1eabf9a309dc50fa0c
 http://127.0.0.1:6878/ace/getstream?id=57506bf315f1b138713ea72c2e97e62dd3bdbe1d
 #EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="CANO AUTO",M+ VAMOS 2 1080p *
 http://127.0.0.1:6878/ace/getstream?id=39b23154b7b7e6d833ff19d78ab7f28550730149
-#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="CANO AUTO",M+ VAMOS 2 1080p **
-http://127.0.0.1:6878/ace/getstream?id=93093630e69cb55fd98345a18cdee97ccf98b304
-#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="CANO AUTO",RFEF TV 1080p *
-http://127.0.0.1:6878/ace/getstream?id=86153335e0add10d241c3c88983b8a54a14aa574
 #EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="CANO AUTO",RFEF TV 1080p *
 http://127.0.0.1:6878/ace/getstream?id=465ce25ecfdde3c0dfc0bbe9ee2e67a0122af8ed
+#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="CANO AUTO",RFEF TV 1080p *
+http://127.0.0.1:6878/ace/getstream?id=86153335e0add10d241c3c88983b8a54a14aa574
 #EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="CANO AUTO",RFEF TV 1080p **
 http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
+#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="CANO AUTO",RFEF TV 1080p **
+http://127.0.0.1:6878/ace/getstream?id=0e3aa60bda687a93561546db2f5aca4f92e5d1ff
 #EXTINF:-1 group-title="CANO AUTO",A Punt 1080p *
 http://127.0.0.1:6878/ace/getstream?id=f35683fbf1ca1960918f3f011b516ff8d1a4d4fd
 #EXTINF:-1 group-title="CANO AUTO",A Punt 1080p **

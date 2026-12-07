@@ -12,12 +12,12 @@
   "m laliga|calidad-3|opcion-1": {
     "nombre": "M+ LaLiga 1080p **",
     "calidad": 3,
-    "hash": "aa1464cc93ed08d065664d65cbb05803dd718b998e12061ecf0e1af2af745aab"
+    "hash": "31827d57a5639084328d2c893efabd3c1f262db4bc786c1bf5006766e40da3d5"
   },
   "m laliga|calidad-3|opcion-2": {
     "nombre": "M+ LaLiga 1080p **",
     "calidad": 3,
-    "hash": "31827d57a5639084328d2c893efabd3c1f262db4bc786c1bf5006766e40da3d5"
+    "hash": "aa1464cc93ed08d065664d65cbb05803dd718b998e12061ecf0e1af2af745aab"
   },
   "m laliga|calidad-3|opcion-3": {
     "nombre": "M+ LaLiga 1080p **",
@@ -185,16 +185,6 @@
     "hash": "13f7ea0eb50c385561e344507483c6b9b3a2866b701219e61689fef7b8c6f876"
   },
   "m golf|calidad-3|opcion-1": {
-    "nombre": "M+ Golf 1080p *",
-    "calidad": 3,
-    "hash": "30e4a87cdcb3770e008788b562b41c97b748b01e34db682d4ebfe34893b58056"
-  },
-  "m golf|calidad-3|opcion-2": {
-    "nombre": "M+ Golf 1080p **",
-    "calidad": 3,
-    "hash": "4628ef58f63e435e1a77f45b3537f6effc33334d35376a3b0d246fc3224ef900"
-  },
-  "m golf|calidad-3|opcion-3": {
     "nombre": "M+ Golf 1080p **",
     "calidad": 3,
     "hash": "dba56e63df765f4ec0199627fa1e29c767b72758fdfe5c8ea985e59ade4ab1ba"
@@ -224,25 +214,25 @@
     "calidad": 3,
     "hash": "6dab8dd43d05f8c257bed192af48fde11fdb8456305bf0639a0a5e0a8121e79b"
   },
-  "m vamos 2|calidad-3|opcion-2": {
-    "nombre": "M+ VAMOS 2 1080p **",
-    "calidad": 3,
-    "hash": "0318f69c0db8fde543be4483bab3eeb84000b1f71ccd8514806b7343e154c8b0"
-  },
   "rfef tv|calidad-3|opcion-1": {
     "nombre": "RFEF TV 1080p *",
     "calidad": 3,
-    "hash": "fed573101949a9c5b9459fe67349ea40891bf21fbcdfc78123861397dd5b773d"
+    "hash": "b3fc9e44b3de9d4e46bbe1a3c5660d5aec7eebb9742b9b27aaf45379129ca0de"
   },
   "rfef tv|calidad-3|opcion-2": {
     "nombre": "RFEF TV 1080p *",
     "calidad": 3,
-    "hash": "b3fc9e44b3de9d4e46bbe1a3c5660d5aec7eebb9742b9b27aaf45379129ca0de"
+    "hash": "fed573101949a9c5b9459fe67349ea40891bf21fbcdfc78123861397dd5b773d"
   },
   "rfef tv|calidad-3|opcion-3": {
     "nombre": "RFEF TV 1080p **",
     "calidad": 3,
     "hash": "39eab7077814ad151034c7353a2481c103c830bffddff0a83a9e669373622c14"
+  },
+  "rfef tv|calidad-3|opcion-4": {
+    "nombre": "RFEF TV 1080p **",
+    "calidad": 3,
+    "hash": "074275c9150a57ecc76735446c21ddc4060b4771653c8d157c944de639848783"
   },
   "a punt|calidad-3|opcion-1": {
     "nombre": "A Punt 1080p *",
