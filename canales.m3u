@@ -30,9 +30,9 @@ http://127.0.0.1:6878/ace/getstream?id=ac21a32b6a6eaded381caa508d1a83c796b36cba
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="CANO AUTO",M+ Liga de Campeones 1080p *
 http://127.0.0.1:6878/ace/getstream?id=e880ab7163b092526a6c85c578d04a5a66658b9e
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="CANO AUTO",M+ Liga de Campeones 1080p **
-http://127.0.0.1:6878/ace/getstream?id=a04015db1c03bf7b0f58702fb253da3c3f375f65
-#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="CANO AUTO",M+ Liga de Campeones 1080p **
 http://127.0.0.1:6878/ace/getstream?id=0841f581fedc91402372e3c9bd6479be38b82342
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="CANO AUTO",M+ Liga de Campeones 1080p **
+http://127.0.0.1:6878/ace/getstream?id=a04015db1c03bf7b0f58702fb253da3c3f375f65
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="CANO AUTO",M+ Liga de Campeones 2 720p *
 http://127.0.0.1:6878/ace/getstream?id=08a08761320d722f21f5cd9d43062805ea848be6
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%202.png" group-title="CANO AUTO",M+ Liga de Campeones 2 1080p *
@@ -68,9 +68,9 @@ http://127.0.0.1:6878/ace/getstream?id=d0775e831727080af23e8a69806cdd4a3f2666a4
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="CANO AUTO",M+ Liga de Campeones 6 1080p *
 http://127.0.0.1:6878/ace/getstream?id=71b6746904a54c0ab4766a88aa033aa391f11287
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="CANO AUTO",M+ Liga de Campeones 6 1080p **
-http://127.0.0.1:6878/ace/getstream?id=c35597dd3dbd9f74d1b923df29e82fc4982c2a02
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="CANO AUTO",M+ Liga de Campeones 6 1080p **
 http://127.0.0.1:6878/ace/getstream?id=60cf5cf14e0ac6eefaed53dc8bddd9c90e8855fd
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="CANO AUTO",M+ Liga de Campeones 6 1080p **
+http://127.0.0.1:6878/ace/getstream?id=c35597dd3dbd9f74d1b923df29e82fc4982c2a02
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="CANO AUTO",M+ Liga de Campeones 7 1080p *
 http://127.0.0.1:6878/ace/getstream?id=60484aaafddbf861a37db13ea37a220e32d9dded
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="CANO AUTO",M+ Liga de Campeones 7 1080p **
@@ -128,11 +128,11 @@ http://127.0.0.1:6878/ace/getstream?id=a8fbe7918831df9d638a5b00f666276f9a522d7d
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 720p **
 http://127.0.0.1:6878/ace/getstream?id=40341e441c961c920400a5d7f1b87ee408b0e721
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
-http://127.0.0.1:6878/ace/getstream?id=597089f37f8f9ae3f752b30396706a9548d01b24
-#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
 http://127.0.0.1:6878/ace/getstream?id=a1cf7216f57b9e83e5b34890c71138684930b044
 #EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
 http://127.0.0.1:6878/ace/getstream?id=e0fc679e9dbc7fa7ef67809f75e4b01fe8960613
+#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="CANO AUTO",DAZN F1 1080p **
+http://127.0.0.1:6878/ace/getstream?id=597089f37f8f9ae3f752b30396706a9548d01b24
 #EXTINF:-1 tvg-id="M+ Deportes HD" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="CANO AUTO",M+ Deportes 720p **
 http://127.0.0.1:6878/ace/getstream?id=17ebca67093cf936d6f37ed1be3055a09ce0ab49
 #EXTINF:-1 tvg-id="M+ Deportes 3" tvg-logo="https://i.ibb.co/jDg5qWD/deportes3.png" group-title="CANO AUTO",M+ Deportes 3 720p **
@@ -178,9 +178,9 @@ http://127.0.0.1:6878/ace/getstream?id=8c73c465102a56e156dfc3639e836a80dd962813
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="CANO AUTO",Dazn MotoGP 720p **
 http://127.0.0.1:6878/ace/getstream?id=93513577069cfb57b4203c1709fe0aab59d2e478
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="CANO AUTO",Dazn MotoGP 1080p **
-http://127.0.0.1:6878/ace/getstream?id=99727d6c2bb052f082ab992e24e3c056a35995d5
-#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="CANO AUTO",Dazn MotoGP 1080p **
 http://127.0.0.1:6878/ace/getstream?id=46e8268618897ac9c68c9fd83a00b81b71fd2d24
+#EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="CANO AUTO",Dazn MotoGP 1080p **
+http://127.0.0.1:6878/ace/getstream?id=99727d6c2bb052f082ab992e24e3c056a35995d5
 #EXTINF:-1 group-title="CANO AUTO",luz *
 http://127.0.0.1:6878/ace/getstream?id=62cc26db863f03f1643acaf555b570e1c3ad29ae
 #EXTINF:-1 group-title="CANO AUTO",luz **
