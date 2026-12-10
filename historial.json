@@ -14,20 +14,10 @@
     "calidad": 3,
     "hash": "2bee8bed0db55fd01050c3696f6a1be6af0502735a6bb8a0df0eead3bb9ac0f9"
   },
-  "m laliga|calidad-3|opcion-3": {
-    "nombre": "M+ LaLiga 1080p **",
-    "calidad": 3,
-    "hash": "17ebde836fed4af8cd5c56094eccaa60d36932c6f5175e0e225737cc0d6c215e"
-  },
   "m laliga 2|calidad-2|opcion-1": {
     "nombre": "M+ LaLiga 2 720p **",
     "calidad": 2,
     "hash": "74a4a42b520c7bc068bf9c48be168126427280ff0e233aa9245f5f7cbc76f768"
-  },
-  "m laliga 3|calidad-2|opcion-1": {
-    "nombre": "M+ LaLiga 3 720p **",
-    "calidad": 2,
-    "hash": "0b5bb85338572c50dd4886bcfc7aee0ccb1b7ce06d503a278a0fbbbb9faf162c"
   },
   "m laliga 3|calidad-3|opcion-1": {
     "nombre": "M+ LaLiga 3 1080p **",
@@ -52,17 +42,12 @@
   "dazn laliga|calidad-3|opcion-1": {
     "nombre": "DAZN LaLiga 1080p **",
     "calidad": 3,
-    "hash": "66884d1c02173af7b15fe97a8e1ed684c688714ba5b263b38e131525010d6bfe"
+    "hash": "c21032a7117ae059888e08d5b228af7e4d6841ef9864884353cdb5857710689c"
   },
   "dazn laliga|calidad-3|opcion-2": {
     "nombre": "DAZN LaLiga 1080p **",
     "calidad": 3,
-    "hash": "c21032a7117ae059888e08d5b228af7e4d6841ef9864884353cdb5857710689c"
-  },
-  "dazn laliga|calidad-3|opcion-3": {
-    "nombre": "DAZN LaLiga 1080p **",
-    "calidad": 3,
-    "hash": "5aed713936ca9b7a606e9805c718f3f1152f47c70e0a7c2760b26e3b6a836b28"
+    "hash": "66884d1c02173af7b15fe97a8e1ed684c688714ba5b263b38e131525010d6bfe"
   },
   "dazn laliga 2|calidad-2|opcion-1": {
     "nombre": "DAZN LaLiga 2 720p *",
@@ -82,12 +67,12 @@
   "m liga de campeones|calidad-3|opcion-2": {
     "nombre": "M+ Liga de Campeones 1080p **",
     "calidad": 3,
-    "hash": "e82b5a03a9011e0a3b2e83c76f1170bde440a5fb7162ef790bf589aa70240fa5"
+    "hash": "7d498a67d10a1507a5965fcf7da54ec215171c615e55713eb2e9309252d7fabf"
   },
   "m liga de campeones|calidad-3|opcion-3": {
     "nombre": "M+ Liga de Campeones 1080p **",
     "calidad": 3,
-    "hash": "7d498a67d10a1507a5965fcf7da54ec215171c615e55713eb2e9309252d7fabf"
+    "hash": "e82b5a03a9011e0a3b2e83c76f1170bde440a5fb7162ef790bf589aa70240fa5"
   },
   "m liga de campeones 2|calidad-2|opcion-1": {
     "nombre": "M+ Liga de Campeones 2 720p *",
@@ -183,11 +168,6 @@
     "nombre": "M+ Liga de Campeones 8 1080p **",
     "calidad": 3,
     "hash": "3b80bbb4b944e8de180fd98bf29f08843867988f906172e4af9877704f0ea82c"
-  },
-  "dazn baloncesto|calidad-2|opcion-1": {
-    "nombre": "DAZN Baloncesto 720p *",
-    "calidad": 2,
-    "hash": "bee844cbb50117bde0e0ad8b9d8d593d823fbb33b5a6a447ca71d018cdec765a"
   },
   "dazn baloncesto|calidad-3|opcion-1": {
     "nombre": "DAZN Baloncesto 1080p *",
@@ -304,11 +284,6 @@
     "calidad": 2,
     "hash": "7e5eb40994ef8dc3dfdb21ee6bbb669f9f3ad75c1b14f565de80ae4005f450e0"
   },
-  "dazn f1|calidad-2|opcion-2": {
-    "nombre": "DAZN F1 720p **",
-    "calidad": 2,
-    "hash": "a24a50dc6fd1fbe248ae3469ff77454e7a50e1b15b6adebaddf757444e4f1175"
-  },
   "dazn f1|calidad-3|opcion-1": {
     "nombre": "DAZN F1 1080p **",
     "calidad": 3,
@@ -404,11 +379,6 @@
     "calidad": 3,
     "hash": "035c595f2f56bd701ae1808f0982768d09500cfb3d05df4556c999510cf9f0e0"
   },
-  "m golf 2|calidad-3|opcion-1": {
-    "nombre": "M+ Golf 2 1080p *",
-    "calidad": 3,
-    "hash": "89a03656ef17d8eabf4e1d7503937c18aa1d5c2650ad11751d9d00b857019e5a"
-  },
   "m vamos|calidad-2|opcion-1": {
     "nombre": "M+ Vamos 720p *",
     "calidad": 2,
@@ -427,14 +397,9 @@
   "rfef tv|calidad-3|opcion-1": {
     "nombre": "RFEF TV 1080p *",
     "calidad": 3,
-    "hash": "9ee2b44a56f7c89364bb6c7108c24df5cbbc252f1e9dfc2a6646f20ba5ca05f4"
-  },
-  "rfef tv|calidad-3|opcion-2": {
-    "nombre": "RFEF TV 1080p *",
-    "calidad": 3,
     "hash": "f18795cbe757ab098397d543376626728603b89855d0e9c0ee8500a85a9dff5b"
   },
-  "rfef tv|calidad-3|opcion-3": {
+  "rfef tv|calidad-3|opcion-2": {
     "nombre": "RFEF TV 1080p **",
     "calidad": 3,
     "hash": "782a69483445ee86d8de48f03b970a1776b8fa89de97506405c67de66f3183d1"
@@ -452,17 +417,12 @@
   "ayudanos|calidad-0|opcion-1": {
     "nombre": "AYUDANOS *",
     "calidad": 0,
-    "hash": "4a7c13f34a489b6165ff760eadbc2254eaddf92c3cd7a609276b4b81b524b4e4"
+    "hash": "ee6340a5a5046c4bc175e56bbceced65220180dee43f2ffe0b4e796ebabf2082"
   },
   "ayudanos|calidad-0|opcion-2": {
     "nombre": "AYUDANOS **",
     "calidad": 0,
-    "hash": "49b0dd520d2a791503a95f3e1e50470aecd8e5b9c03419f99c8e16743766d58c"
-  },
-  "bein sports 2 tr|calidad-3|opcion-1": {
-    "nombre": "Bein Sports 2 TR 1080p *",
-    "calidad": 3,
-    "hash": "a2c7730dd3f85afbf9f22a4b7e4577834bd5fd61c5bef8f358b39379fa99e493"
+    "hash": "ac1f5f546d08001da8c724507adab7ce36942b006a83127b15d5321a156135bf"
   },
   "bein sports tr|calidad-3|opcion-1": {
     "nombre": "Bein Sports TR 1080p *",
@@ -522,17 +482,17 @@
   "dazn motogp|calidad-3|opcion-2": {
     "nombre": "Dazn MotoGP 1080p **",
     "calidad": 3,
-    "hash": "f5e0cce5c9801b01c9034f3f244333f2a8b0340eb6426f52c8b7877deeab8477"
+    "hash": "2615903e7b68cbd6029a6d3784d73898d8b841045908bec6aade88a5a335d94d"
   },
   "dazn motogp|calidad-3|opcion-3": {
     "nombre": "Dazn MotoGP 1080p **",
     "calidad": 3,
-    "hash": "2615903e7b68cbd6029a6d3784d73898d8b841045908bec6aade88a5a335d94d"
+    "hash": "bb58e9cf119c2d4d692c34322b9526f3ce8b322767477fb657663b7ea92ab316"
   },
   "dazn motogp|calidad-3|opcion-4": {
     "nombre": "Dazn MotoGP 1080p **",
     "calidad": 3,
-    "hash": "bb58e9cf119c2d4d692c34322b9526f3ce8b322767477fb657663b7ea92ab316"
+    "hash": "f5e0cce5c9801b01c9034f3f244333f2a8b0340eb6426f52c8b7877deeab8477"
   },
   "sky sport motogp|calidad-3|opcion-1": {
     "nombre": "Sky Sport MotoGP 1080p **",
