@@ -4,11 +4,11 @@ http://127.0.0.1:6878/ace/getstream?id=ba7ae8913bc07a8221273768a49b0dd79b577b10
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 720p **
 http://127.0.0.1:6878/ace/getstream?id=aa018b37861b055a7b72a667208e13977831910e
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
-http://127.0.0.1:6878/ace/getstream?id=050b5aa555e30f2e5c198b82f9569edd9cb11073
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
 http://127.0.0.1:6878/ace/getstream?id=bc9b30e2b9f68f1bf8086bbb8a91769d79542f0c
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
 http://127.0.0.1:6878/ace/getstream?id=093ee9a0b6b526f37f1b746b181b705041c072ae
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="CANO AUTO",M+ LaLiga 1080p **
+http://127.0.0.1:6878/ace/getstream?id=050b5aa555e30f2e5c198b82f9569edd9cb11073
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="CANO AUTO",M+ LaLiga 2 720p **
 http://127.0.0.1:6878/ace/getstream?id=091b1684e190443b8e7eb384f2949d721dbd4810
 #EXTINF:-1 tvg-id="M+ LaLiga 2 HD" tvg-logo="https://i.ibb.co/Tc97zSb/liga2.png" group-title="CANO AUTO",M+ LaLiga 2 1080p **
@@ -28,9 +28,9 @@ http://127.0.0.1:6878/ace/getstream?id=f8a1df8f047be0e720461cbd56e673d4600ccd02
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="CANO AUTO",M+ Liga de Campeones 3 1080p **
 http://127.0.0.1:6878/ace/getstream?id=85b8ceae9fb20398728547ac4718140e7eff5bc0
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="CANO AUTO",M+ Liga de Campeones 4 1080p **
-http://127.0.0.1:6878/ace/getstream?id=657e784948a145197d1b1b1025c620017c944859
-#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="CANO AUTO",M+ Liga de Campeones 4 1080p **
 http://127.0.0.1:6878/ace/getstream?id=5ae83d87f127cc06ecc8fb91a8ac42174e97b2dd
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%204.png" group-title="CANO AUTO",M+ Liga de Campeones 4 1080p **
+http://127.0.0.1:6878/ace/getstream?id=657e784948a145197d1b1b1025c620017c944859
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="CANO AUTO",M+ Liga de Campeones 5 1080p **
 http://127.0.0.1:6878/ace/getstream?id=7461a2312849421e9a34e87a54a311830e6813d5
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 5" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%205.png" group-title="CANO AUTO",M+ Liga de Campeones 5 1080p **
@@ -48,9 +48,9 @@ http://127.0.0.1:6878/ace/getstream?id=d70c3045c16bcc00107efa071589fdeef09447a7
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="CANO AUTO",DAZN Baloncesto 1080p *
 http://127.0.0.1:6878/ace/getstream?id=f5c1472dea24100c071b50dfac30a0d1d10605c5
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="CANO AUTO",DAZN Baloncesto 1080p **
-http://127.0.0.1:6878/ace/getstream?id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="CANO AUTO",DAZN Baloncesto 1080p **
 http://127.0.0.1:6878/ace/getstream?id=9c20fb0be1246be3fc9db8d76a7b5b150737454e
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="CANO AUTO",DAZN Baloncesto 1080p **
+http://127.0.0.1:6878/ace/getstream?id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="CANO AUTO",DAZN Baloncesto 2 720p *
 http://127.0.0.1:6878/ace/getstream?id=d20221c109bb12a97d8041f3a6d98e2e1b89a179
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="CANO AUTO",DAZN Baloncesto 2 1080p **
@@ -71,8 +71,6 @@ http://127.0.0.1:6878/ace/getstream?id=47bbf754f2e3bf618a59470cb416c1c4899e6b82
 http://127.0.0.1:6878/ace/getstream?id=0814944e3d708706c6cdbfd7419432f5939d406f
 #EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="CANO AUTO",DAZN 1 1080p *
 http://127.0.0.1:6878/ace/getstream?id=7d5ecb35d49a7f8d191df5c8201e8521d799142a
-#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-logo="https://i.ibb.co/Kz0GXSX/dazn2.png" group-title="CANO AUTO",DAZN 2 1080p **
-http://127.0.0.1:6878/ace/getstream?id=fc4d4552898065f010da2a8988d97572525274e7
 #EXTINF:-1 tvg-id="DAZN 3 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="CANO AUTO",DAZN 3 1080p **
 http://127.0.0.1:6878/ace/getstream?id=63633adafa955d7d720e0f2753b4b59185056dcb
 #EXTINF:-1 tvg-id="DAZN 4 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="CANO AUTO",DAZN 4 1080p *
@@ -111,8 +109,6 @@ http://127.0.0.1:6878/ace/getstream?id=236feef2be4fd47543dba866c98fffa8ef35128a
 http://127.0.0.1:6878/ace/getstream?id=2fcb2146681fac85094c26e6552f0adbbbb00e30
 #EXTINF:-1 tvg-id="M+ Deportes 2 HD" tvg-logo="https://i.ibb.co/q95fBKV/deportes2.png" group-title="CANO AUTO",M+ Deportes 2 720p **
 http://127.0.0.1:6878/ace/getstream?id=d77ec54e762a79b437882e4436973e060cfe9722
-#EXTINF:-1 tvg-id="M+ Deportes 3" tvg-logo="https://i.ibb.co/jDg5qWD/deportes3.png" group-title="CANO AUTO",M+ Deportes 3 1080p **
-http://127.0.0.1:6878/ace/getstream?id=d51b779ada7ef9985ea2d532f41ea6a5823ec422
 #EXTINF:-1 tvg-id="M+ Deportes 4" tvg-logo="https://i.ibb.co/WDN9NN9/deportes4.png" group-title="CANO AUTO",M+ Deportes 4 720p *
 http://127.0.0.1:6878/ace/getstream?id=05b00f49dfc487b5ebfe4c8ed7730751b63e0169
 #EXTINF:-1 tvg-id="M+ Deportes 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/deportes-5-por-movistar-plus-es.png" group-title="CANO AUTO",M+ Deportes 5 1080p *
@@ -139,8 +135,6 @@ http://127.0.0.1:6878/ace/getstream?id=376b4740a87a0c1e6c03a7889b6a287223071e38
 http://127.0.0.1:6878/ace/getstream?id=46eb90714b463fa91d155530e3605a47a9ee25f4
 #EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="CANO AUTO",RFEF TV 1080p *
 http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
-#EXTINF:-1 tvg-id="Primera Federación" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/df/Logo_Primera_RFEF_2021.png/revision/latest?cb=20230620215900&path-prefix=es" group-title="CANO AUTO",RFEF TV 1080p **
-http://127.0.0.1:6878/ace/getstream?id=037c2dc1d4716fee90aa7408f053a33d8cb7830a
 #EXTINF:-1 tvg-id="La 1 HD" tvg-logo="https://i.ibb.co/Vf2GT70/la1.png" group-title="CANO AUTO",La 1 TVE 1080p **
 http://127.0.0.1:6878/ace/getstream?id=be19cf03574b4b4fdc9a16cb5af01355097ec19c
 #EXTINF:-1 group-title="CANO AUTO",M+ 0 1080p **
@@ -167,3 +161,7 @@ http://127.0.0.1:6878/ace/getstream?id=a2a0bddf8816babbbc1a700521df07f8a27750ea
 http://127.0.0.1:6878/ace/getstream?id=83f10a526eff9c9635550ea6a76216ba0314fcee
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://hips.hearstapps.com/vader-prod.s3.amazonaws.com/1772006365-dazn-motogp-699eaba85423e.jpg" group-title="CANO AUTO",Dazn MotoGP 720p **
 http://127.0.0.1:6878/ace/getstream?id=458272263fa9a1eeda73057132947bb266ffff42
+#EXTINF:-1 group-title="CANO AUTO",Tyson Fury vs Anthony Joshua **
+http://127.0.0.1:6878/ace/getstream?id=d768f7a6deea74ecfc934c26663db5234077b69a
+#EXTINF:-1 group-title="CANO AUTO",TYSON FURY VS ANTHONY JOSHUA NETFLIX **
+http://127.0.0.1:6878/ace/getstream?id=b6e9036388f0c5c3a877de9d998f9bafee820d83
