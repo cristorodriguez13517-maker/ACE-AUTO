@@ -32,12 +32,12 @@
   "dazn laliga|calidad-3|opcion-1": {
     "nombre": "DAZN LaLiga 1080p **",
     "calidad": 3,
-    "hash": "66884d1c02173af7b15fe97a8e1ed684c688714ba5b263b38e131525010d6bfe"
+    "hash": "c21032a7117ae059888e08d5b228af7e4d6841ef9864884353cdb5857710689c"
   },
   "dazn laliga|calidad-3|opcion-2": {
     "nombre": "DAZN LaLiga 1080p **",
     "calidad": 3,
-    "hash": "c21032a7117ae059888e08d5b228af7e4d6841ef9864884353cdb5857710689c"
+    "hash": "66884d1c02173af7b15fe97a8e1ed684c688714ba5b263b38e131525010d6bfe"
   },
   "dazn laliga 4|calidad-3|opcion-1": {
     "nombre": "DAZN LaLiga 4 1080p **",
@@ -47,12 +47,12 @@
   "m liga de campeones|calidad-3|opcion-1": {
     "nombre": "M+ Liga de Campeones 1080p **",
     "calidad": 3,
-    "hash": "7d498a67d10a1507a5965fcf7da54ec215171c615e55713eb2e9309252d7fabf"
+    "hash": "e82b5a03a9011e0a3b2e83c76f1170bde440a5fb7162ef790bf589aa70240fa5"
   },
   "m liga de campeones|calidad-3|opcion-2": {
     "nombre": "M+ Liga de Campeones 1080p **",
     "calidad": 3,
-    "hash": "e82b5a03a9011e0a3b2e83c76f1170bde440a5fb7162ef790bf589aa70240fa5"
+    "hash": "7d498a67d10a1507a5965fcf7da54ec215171c615e55713eb2e9309252d7fabf"
   },
   "m liga de campeones 2|calidad-3|opcion-1": {
     "nombre": "M+ Liga de Campeones 2 1080p **",
@@ -92,12 +92,12 @@
   "m liga de campeones 6|calidad-3|opcion-1": {
     "nombre": "M+ Liga de Campeones 6 1080p **",
     "calidad": 3,
-    "hash": "15ccce8cb531bc81c5a3ffe9a5ee11cbf154c26f9cb9b0f7c20ab5e4b69b3089"
+    "hash": "897f7f14a0fcfd4cc63cd5a6d79f2f14299fe44560513bcfba2c787007355588"
   },
   "m liga de campeones 6|calidad-3|opcion-2": {
     "nombre": "M+ Liga de Campeones 6 1080p **",
     "calidad": 3,
-    "hash": "897f7f14a0fcfd4cc63cd5a6d79f2f14299fe44560513bcfba2c787007355588"
+    "hash": "15ccce8cb531bc81c5a3ffe9a5ee11cbf154c26f9cb9b0f7c20ab5e4b69b3089"
   },
   "m liga de campeones 7|calidad-3|opcion-1": {
     "nombre": "M+ Liga de Campeones 7 1080p **",
@@ -127,12 +127,12 @@
   "dazn baloncesto|calidad-3|opcion-2": {
     "nombre": "DAZN Baloncesto 1080p **",
     "calidad": 3,
-    "hash": "441f02221cecb98d736dc75f80eeb8c119791bcb0a39528ebbbf8db641783bd6"
+    "hash": "a60f96a087733edb6b16ab17db38a3939311416b5c19092f09d6236f5be5d47c"
   },
   "dazn baloncesto|calidad-3|opcion-3": {
     "nombre": "DAZN Baloncesto 1080p **",
     "calidad": 3,
-    "hash": "a60f96a087733edb6b16ab17db38a3939311416b5c19092f09d6236f5be5d47c"
+    "hash": "441f02221cecb98d736dc75f80eeb8c119791bcb0a39528ebbbf8db641783bd6"
   },
   "dazn baloncesto 2|calidad-3|opcion-1": {
     "nombre": "DAZN Baloncesto 2 1080p **",
@@ -219,6 +219,11 @@
     "calidad": 3,
     "hash": "7cb551e883de5aba66f9f0a51be15e40f9c21677744590be11b3ff5d49cd3417"
   },
+  "eurosport 1|calidad-2|opcion-1": {
+    "nombre": "Eurosport 1 720p **",
+    "calidad": 2,
+    "hash": "a2ad32bc11649f0fc398fe7d77c748dcd6873620b1181424e6485d57fc4aed38"
+  },
   "eurosport 1|calidad-3|opcion-1": {
     "nombre": "Eurosport 1 1080p *",
     "calidad": 3,
@@ -238,6 +243,11 @@
     "nombre": "Eurosport 2 1080p *",
     "calidad": 3,
     "hash": "27a64adc8c0a6f6142e549ebb75bc03e15172601cdd0fc61f24c2b3495a52734"
+  },
+  "eurosport 2|calidad-3|opcion-2": {
+    "nombre": "Eurosport 2 1080p **",
+    "calidad": 3,
+    "hash": "76878e5832c34f9a1d1cc36f934d78bb8e9003efe7569ef30ab33466a402dfdf"
   },
   "dazn f1|calidad-3|opcion-1": {
     "nombre": "DAZN F1 1080p **",
@@ -369,11 +379,6 @@
     "calidad": 3,
     "hash": "f4dae80f3f6bf8370cee42e78f79d24f72451894aab9010aae1528e3b67cfeb6"
   },
-  "m vamos 3|calidad-3|opcion-2": {
-    "nombre": "M+ VAMOS 3 1080p *",
-    "calidad": 3,
-    "hash": "a9ac39b3d9340fff1681565fff141cf3d5ae223cebe2100870a24160917d8ad0"
-  },
   "rfef tv|calidad-3|opcion-1": {
     "nombre": "RFEF TV 1080p *",
     "calidad": 3,
@@ -427,12 +432,12 @@
   "sky sport golf|calidad-0|opcion-1": {
     "nombre": "Sky Sport Golf **",
     "calidad": 0,
-    "hash": "d1008244e1eaee87b2ef80563d307e911565432f17ff4ae916669710d1bf6609"
+    "hash": "5f1ebba50bfc2ea3e28ecaa5babb86a4db543ae7cc031f8e6afc6fc378ff9854"
   },
   "sky sport golf|calidad-0|opcion-2": {
     "nombre": "Sky Sport Golf **",
     "calidad": 0,
-    "hash": "5f1ebba50bfc2ea3e28ecaa5babb86a4db543ae7cc031f8e6afc6fc378ff9854"
+    "hash": "d1008244e1eaee87b2ef80563d307e911565432f17ff4ae916669710d1bf6609"
   },
   "sky sports golf|calidad-2|opcion-1": {
     "nombre": "Sky Sports Golf 720p *",
