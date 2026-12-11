@@ -1,16 +1,13 @@
 # Última actualización ACE-AUTO
 
-Fecha: 11/12/2026 03:00 UTC
+Fecha: 11/12/2026 04:00 UTC
 
 Canales añadidos: 0
-Canales eliminados: 2
-Canales modificados: 3
-
-### Eliminados
-- M+ LaLiga 4 1080p *
-- DAZN 3 1080p **
+Canales eliminados: 0
+Canales modificados: 4
 
 ### Modificados
-- M+ Liga de Campeones 6 1080p **
-- M+ Liga de Campeones 6 1080p **
-- DAZN 3 1080p **
+- DAZN LaLiga 1080p **
+- DAZN LaLiga 1080p **
+- DAZN Baloncesto 1080p **
+- DAZN Baloncesto 1080p **
