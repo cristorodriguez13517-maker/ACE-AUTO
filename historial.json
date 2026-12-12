@@ -47,22 +47,22 @@
   "m liga de campeones 4|calidad-3|opcion-1": {
     "nombre": "M+ Liga de Campeones 4 1080p **",
     "calidad": 3,
-    "hash": "6c9cc7feb76afbb4dd8393561ce96a08c29378b2afc510124815d9d98496759b"
+    "hash": "7694ac9ca7341738e6cd7d650877a3eefffb0b502237c708678f52c1c5084ba7"
   },
   "m liga de campeones 4|calidad-3|opcion-2": {
     "nombre": "M+ Liga de Campeones 4 1080p **",
     "calidad": 3,
-    "hash": "7694ac9ca7341738e6cd7d650877a3eefffb0b502237c708678f52c1c5084ba7"
+    "hash": "6c9cc7feb76afbb4dd8393561ce96a08c29378b2afc510124815d9d98496759b"
   },
   "m liga de campeones 5|calidad-3|opcion-1": {
     "nombre": "M+ Liga de Campeones 5 1080p **",
     "calidad": 3,
-    "hash": "60bcd1ef3fbae9f5960fdf9e824e0ba259ffd4b7017fb3d09dbddd8aa6cb2eae"
+    "hash": "d742cfe955dab0f463d5a40d6d0fbc409b864fea0e5459dd3c69c41ad60d3aa6"
   },
   "m liga de campeones 5|calidad-3|opcion-2": {
     "nombre": "M+ Liga de Campeones 5 1080p **",
     "calidad": 3,
-    "hash": "d742cfe955dab0f463d5a40d6d0fbc409b864fea0e5459dd3c69c41ad60d3aa6"
+    "hash": "60bcd1ef3fbae9f5960fdf9e824e0ba259ffd4b7017fb3d09dbddd8aa6cb2eae"
   },
   "m liga de campeones 6|calidad-3|opcion-1": {
     "nombre": "M+ Liga de Campeones 6 1080p **",
@@ -97,12 +97,12 @@
   "dazn baloncesto|calidad-3|opcion-2": {
     "nombre": "DAZN Baloncesto 1080p **",
     "calidad": 3,
-    "hash": "441f02221cecb98d736dc75f80eeb8c119791bcb0a39528ebbbf8db641783bd6"
+    "hash": "a60f96a087733edb6b16ab17db38a3939311416b5c19092f09d6236f5be5d47c"
   },
   "dazn baloncesto|calidad-3|opcion-3": {
     "nombre": "DAZN Baloncesto 1080p **",
     "calidad": 3,
-    "hash": "a60f96a087733edb6b16ab17db38a3939311416b5c19092f09d6236f5be5d47c"
+    "hash": "441f02221cecb98d736dc75f80eeb8c119791bcb0a39528ebbbf8db641783bd6"
   },
   "dazn baloncesto 2|calidad-2|opcion-1": {
     "nombre": "DAZN Baloncesto 2 720p *",
@@ -309,17 +309,7 @@
     "calidad": 0,
     "hash": "fefd1c790834c8d19552afdba6c02cadc3a375d317bbd59248d383bd96a78e41"
   },
-  "esport3|calidad-2|opcion-1": {
-    "nombre": "Esport3 720p *",
-    "calidad": 2,
-    "hash": "c13d719d83ae8fe25c9a501703f0df4efb9d854cfba43ec8dd70500b1b2f1bd3"
-  },
   "esport3|calidad-3|opcion-1": {
-    "nombre": "Esport3 1080p *",
-    "calidad": 3,
-    "hash": "e79ba457875a766a11dce535acaaa849abcd519a3a12352fb3e93b8aadedfae2"
-  },
-  "esport3|calidad-3|opcion-2": {
     "nombre": "Esport3 1080p **",
     "calidad": 3,
     "hash": "8e589565e792eff5c52a19d33e07a836189c33fae24de3154cef73f90e606d53"
@@ -370,14 +360,14 @@
     "hash": "2d8ab32ec62feed4ff94f57f5aefd899d69394f901257ca4f757f838499119d3"
   },
   "tyson fury vs anthony joshua|calidad-0|opcion-1": {
-    "nombre": "TYSON FURY VS ANTHONY JOSHUA **",
-    "calidad": 0,
-    "hash": "12912718efde91afb45b2ab23f2ee59d8caef6db7f53e7f10980331a4c7e0061"
-  },
-  "tyson fury vs anthony joshua|calidad-0|opcion-2": {
     "nombre": "Tyson Fury vs Anthony Joshua **",
     "calidad": 0,
     "hash": "d39d25ef520b965edd18f12e9f0643cef59d145e24ae3153402a459406393fc6"
+  },
+  "tyson fury vs anthony joshua|calidad-0|opcion-2": {
+    "nombre": "TYSON FURY VS ANTHONY JOSHUA **",
+    "calidad": 0,
+    "hash": "12912718efde91afb45b2ab23f2ee59d8caef6db7f53e7f10980331a4c7e0061"
   },
   "tyson fury vs anthony joshua 5 00 pm netflix espanol|calidad-0|opcion-1": {
     "nombre": "Tyson Fury vs Anthony Joshua - 5:00 PM - Netflix Español **",
